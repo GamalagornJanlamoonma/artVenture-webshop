@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARTventure. – Kuratierte Wallpaper-Engine & Digital Art Software</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Direkt zum Hauptinhalt springen</a>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="ARTventure Startseite">ART<span>venture.</span></a>
+      <nav aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Shop &amp; Software</a></li>
+          <li><a href="about.html">About Us &amp; Marken</a></li>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="rechtliches.html">Impressum &amp; Rechtliches</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div id="cart-feedback" class="status-banner" role="status" aria-live="polite" hidden></div>
+
+    <section class="hero" aria-labelledby="hero-heading">
+      <div>
+        <span class="badge">Desktop-Software v2.4 • Windows &amp; macOS</span>
+        <h1 id="hero-heading">Echte Kunst als lebendige Wallpaper-Engine für deinen Bildschirm.</h1>
+        <p>
+          <strong>ARTventure.</strong> entstand aus der Idee, eine Brücke zwischen aufstrebenden Künstlerinnen und Künstlern sowie Kunstliebhabern zu schlagen – für alle, die eine breite Bandbreite an Stilen entdecken möchten und sich einen unkomplizierten, direkten Zugang zu echter Kunst wünschen.
+        </p>
+        <p>
+          Unsere Desktop-Software verwandelt handgezeichnete Werke (100 % ohne KI) in ressourcenschonende, dynamische Hintergründe mit Parallax-Tiefe, Tageszeit-Anpassung und Multi-Monitor-Unterstützung.
+        </p>
+        <div class="hero-actions">
+          <a href="#editionen" class="btn btn-primary">Software-Editionen entdecken</a>
+          <button type="button" class="btn btn-secondary" onclick="playPreviewTone()">Engine-Startsound testen</button>
+        </div>
+        <p id="audio-status" aria-live="polite" style="margin-top:0.75rem; font-size:0.9rem;"></p>
+      </div>
+      <div class="hero-preview">
+        <img src="images/Bild5.png" alt="Vorschau der ARTventure Wallpaper-Engine mit dem Motiv Seerosenteich">
+      </div>
+    </section>
+
+    <section aria-labelledby="funktionen-heading">
+      <h2 id="funktionen-heading">Software-Funktionen &amp; Geschäftsmodell</h2>
+      <div class="grid-3">
+        <div class="info-box">
+          <h3>Kernfunktionen der App</h3>
+          <ul>
+            <li>4K-Skalierung &amp; sanfte Parallax-Bewegung</li>
+            <li>Automatischer Wechsel nach Tageszeit oder Fokus-Timer</li>
+            <li>Akku-Sparmodus (pausiert automatisch bei Vollbild-Apps)</li>
+            <li>Offline-Bibliothek ohne Cloud-Zwang</li>
+          </ul>
+        </div>
+        <div class="info-box">
+          <h3>Zielgruppe</h3>
+          <ul>
+            <li>Kunst- und Designinteressierte</li>
+            <li>Studierende, Kreative &amp; Home-Office-Nutzer</li>
+            <li>Desktop-Enthusiasten (Windows 10/11 &amp; macOS)</li>
+          </ul>
+        </div>
+        <div class="info-box">
+          <h3>Freemium &amp; Lizenzen</h3>
+          <ul>
+            <li><strong>ARTventure. Free:</strong> Kostenlose Basis-Engine mit 1 Standard-Theme</li>
+            <li><strong>Artist-Editionen (Einmalkauf):</strong> Dauerhafte Lizenz ab 5,90 €</li>
+            <li><strong>ARTventure. Pro (Abo):</strong> 4,99 €/Monat für alle Editionen &amp; Updates</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="editionen" aria-labelledby="katalog-heading">
+      <h2 id="katalog-heading">Kuratierte Artist-Editionen</h2>
+      <p>
+        Unsere digitale Galerie bietet diesen Arbeiten die Möglichkeit, eine eigene Bühne zu erhalten und von Menschen auf der ganzen Welt betrachtet und erworben zu werden.
+      </p>
+
+      <div class="filter-bar" role="group" aria-label="Stilrichtung filtern">
+        <button type="button" class="filter-btn active" data-category="Alle">Alle Editionen</button>
+        <button type="button" class="filter-btn" data-category="Impressionismus">Impressionismus</button>
+        <button type="button" class="filter-btn" data-category="Moderne">Moderne</button>
+        <button type="button" class="filter-btn" data-category="Atmosphäre">Atmosphäre</button>
+        <button type="button" class="filter-btn" data-category="Illustration">Illustration</button>
+      </div>
+
+      <div id="catalog-grid" class="grid-3"></div>
+    </section>
+
+    <section class="info-box" aria-labelledby="artist-call-heading">
+      <h2 id="artist-call-heading">Eigene Kunst als Wallpaper-Edition veröffentlichen</h2>
+      <p>
+        Du möchtest deine eigenen Werke über <strong>ARTventure.</strong> als interaktive Wallpaper-Edition präsentieren? Schick uns einfach ein paar Bilder deiner Arbeiten sowie kurze Infos zu dir an <a href="mailto:artists@artventure-software.at">artists@artventure-software.at</a> – wir melden uns persönlich bei dir.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong>ARTventure. Software e.U.</strong> • Wien, Österreich<br>
+        <small>Lehrveranstaltungs-Projekt (Gemockter Webshop ohne echte Zahlungsabwicklung)</small>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About Us &amp; Marken</a>
+        <a href="lizenz.html">Lizenzbedingungen</a>
+        <a href="kontakt.html">Kontakt</a>
+        <a href="rechtliches.html#impressum">Impressum (§ 24 MedienG)</a>
+        <a href="rechtliches.html#datenschutz">Datenschutz</a>
+        <a href="rechtliches.html#barrierefreiheit">Barrierefreiheit</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

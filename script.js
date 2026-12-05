@@ -109,26 +109,6 @@ function mockPurchase(title, price) {
   }
 }
 
-// Synthetischer UI-Sound (Web Audio API – eigene Code-Erzeugung, keine fremden Urheberrechte)
-function playPreviewTone() {
-  const AudioCtx = window.AudioContext || window.webkitAudioContext;
-  if (!AudioCtx) return;
-  const ctx = new AudioCtx();
-  const osc = ctx.createOscillator();
-  const gain = ctx.createGain();
-  osc.type = "sine";
-  osc.frequency.setValueAtTime(528, ctx.currentTime);
-  gain.gain.setValueAtTime(0.08, ctx.currentTime);
-  gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.6);
-  osc.connect(gain);
-  gain.connect(ctx.destination);
-  osc.start();
-  osc.stop(ctx.currentTime + 0.6);
-
-  const info = document.getElementById("audio-status");
-  if (info) info.textContent = "Ambient-Startton der ARTventure. Wallpaper-Engine abgespielt (528 Hz Sinus-Synthese).";
-}
-
 document.addEventListener("DOMContentLoaded", () => {
   renderCatalog("Alle");
 

@@ -1,67 +1,67 @@
 const SOFTWARE_EDITIONS = [
   {
     id: 1,
-    title: "ARTventure. Engine – Seerosenteich Edition",
+    title: "Seerosenteich Edition",
     artist: "Gamalagorn Janlamoonma",
     category: "Impressionismus",
-    version: "v2.4 (Windows / macOS)",
-    features: "4K-Parallax-Engine, Tageslicht-Farbverlauf & sanfte Wasserbewegung",
-    price: "6,50 €",
+    version: "(Windows / macOS)",
+    features: "4K-Skalierung, sanfte Wasserbewegung, ",
+    price: "5,90 €",
     image: "images/Bild5.png",
     alt: "Impressionistisches digitales Artwork eines Seerosenteichs mit rosa Blüten und grünen Pflanzen"
   },
   {
     id: 2,
-    title: "ARTventure. Engine – Blues Architecture",
+    title: "Blues Edition",
     artist: "Gamalagorn Janlamoonma",
     category: "Moderne",
-    version: "v2.4 (Windows / macOS)",
-    features: "Multi-Monitor-Layout, Night-Shift-Kontrast & geometrische Lichtakzente",
+    version: "(Windows / macOS)",
+    features: "4K-Skalierung, animierte Lichter von den Häusern, Nacht- oder Tagmodus",
     price: "7,80 €",
     image: "images/Bild2.png",
     alt: "Moderne geometrische Stadtansicht in Türkis, Blau und Gelb"
   },
   {
     id: 3,
-    title: "ARTventure. Engine – Winter Mist",
+    title: "Winter Mist - Edition",
     artist: "Gamalagorn Janlamoonma",
     category: "Atmosphäre",
-    version: "v2.4 (Windows / macOS)",
-    features: "Ruhiger Fokus-Modus, sanfte Nebel-Animation & Akku-Sparprofil",
+    version: "(Windows / macOS)",
+    features: "4K-Skalierung, poppiger Kontrast",
     price: "6,90 €",
     image: "images/Bild6.png",
     alt: "Weiche, pastellfarbene Farbflächen wie sanfter Winternebel"
   },
   {
     id: 4,
-    title: "ARTventure. Engine – Nächtliche Stille",
+    title: "Nächtliche Stille - Edition",
     artist: "Gamalagorn Janlamoonma",
     category: "Moderne",
-    version: "v2.4 (Windows / macOS)",
-    features: "OLED-Dark-Mode-Optimierung, Sternenlicht-Partikel & Timer-Wechsel",
-    price: "6,20 €",
+    version: "(Windows / macOS)",
+    features: "4K-Skalierung, Schnee-Partikel, Leuchteffekte für die Fenster",
+    price: "6,90 €",
     image: "images/Bild4.png",
     alt: "Dunkelblauer Hintergrund mit feinen weißen Linien einer nächtlichen Häuserreihe"
   },
   {
     id: 5,
-    title: "ARTventure. Engine – MEs Pop-Pattern",
+    title: "MEs - Edition",
     artist: "Gamalagorn Janlamoonma",
     category: "Illustration",
-    version: "v2.4 (Windows / macOS)",
-    features: "Interaktiver Maus-Parallax-Effekt & dynamische Muster-Skalierung",
+    version: "(Windows / macOS)",
+    features: "4K-Skalierung, bewegende Illustration",
     price: "5,90 €",
     image: "images/Bild1.png",
     alt: "Wiederholendes illustratives Muster mit kleinen Figuren, Herzen und bunten Formen"
   },
   {
     id: 6,
-    title: "ARTventure. Engine – Maroon Trees",
+    title: "Maroon - Edition",
     artist: "Gamalagorn Janlamoonma",
     category: "Illustration",
-    version: "v2.4 (Windows / macOS)",
-    features: "Kontraststarker Abend-Modus & sanfter Wind-Shader",
-    price: "6,40 €",
+    version: "(Windows / macOS)",
+    features: "4K-Skalierung, sanfter Wind-Shader",
+    price: "6,90 €",
     image: "images/Bild3.png",
     alt: "Dunkelroter Hintergrund mit weißen Konturen herzförmiger Baumkronen"
   }
@@ -100,7 +100,7 @@ function mockPurchase(title, price) {
     box.hidden = false;
     box.innerHTML = `
       <div>
-        <strong>Bestell-Simulation (Mock):</strong> <em>${title}</em> (${price}) wurde mit Einmal-Nutzungslizenz vorgemerkt. 
+        <strong>Bestell-Simulation:</strong> <em>${title}</em> (${price}) wurde mit Einmallizenz vorgemerkt. 
         <a href="lizenz.html">Lizenzbedingungen ansehen</a>
       </div>
       <button class="btn btn-secondary" type="button" onclick="this.parentElement.hidden=true">Schließen</button>

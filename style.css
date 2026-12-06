@@ -371,6 +371,10 @@ input, textarea, select {
   gap: 1rem;
 }
 
+.status-banner[hidden] {
+  display: none;
+}
+
 /* Footer */
 footer {
   background: var(--bg-surface);

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us &amp; Marken – ARTventure.</title>
+  <title>About Us – ARTventure.</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,14 +11,20 @@
 
   <header>
     <div class="nav-container">
-      <a href="index.html" class="logo">ART<span>venture.</span></a>
+      <a href="index.html" class="logo" aria-label="ARTventure Startseite">
+        <svg class="brand-wordmark" width="215" height="38" viewBox="0 0 215 38" role="img" aria-hidden="true" style="display: block;">
+          <text x="0" y="29" fill="#f5f5f7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="0.5">ART</text>
+          <text x="58" y="29" fill="#a78bfa" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="0.2">venture.</text>
+          <rect x="61" y="13.5" width="96" height="3" rx="1.5" fill="#a78bfa" />
+        </svg>
+      </a>
       <nav aria-label="Hauptnavigation">
         <ul>
-          <li><a href="index.html">Shop &amp; Software</a></li>
-          <li><a href="about.html" aria-current="page">About Us &amp; Marken</a></li>
+          <li><a href="index.html">Shop</a></li>
+          <li><a href="about.html" aria-current="page">About Us</a></li>
           <li><a href="lizenz.html">Lizenz</a></li>
           <li><a href="kontakt.html">Kontakt</a></li>
-          <li><a href="rechtliches.html">Impressum &amp; Rechtliches</a></li>
+          <li><a href="rechtliches.html">Impressum und Rechtliches</a></li>
         </ul>
       </nav>
     </div>
@@ -41,7 +47,7 @@
     </section>
 
     <section aria-labelledby="marken-heading">
-      <h2 id="marken-heading">Unsere drei Markenformen &amp; ihre Bedeutung </h2>
+      <h2 id="marken-heading">Unsere drei Markenformen und ihre Bedeutung </h2>
       <p>
         Um unsere Software-Plattform rechtlich und visuell eindeutig im Markt zu positionieren, setzt ARTventure. auf drei rechtlich unterschiedliche Markenformen:
       </p>
@@ -53,7 +59,7 @@
         </article>
 
         <article class="info-box">
-          <h3>2. Bildmarke (Icon-Signet)</h3>
+          <h3>2. Bildmarke</h3>
           <svg width="84" height="84" viewBox="0 0 84 84" role="img" aria-label="ARTventure Bildmarke: Violett-blauer Berg mit Schneespitze in abgerundetem Rahmen" style="margin:0.5rem 0;">
             <defs>
               <linearGradient id="bergViolettBlau" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -66,17 +72,23 @@
             <polygon points="42,20 66,60 42,60" fill="#2b4acb" opacity="0.55"/>
             <polygon points="42,20 33,35 38,33 42,37 46,33 51,35" fill="#f5f5f7"/>
           </svg>
-          <p><strong>Bedeutung:</strong> Ein App-Icon, das einen abgerundeten Rahmen mit einem violett-blauen Berg und einer weißen Schneespitze verbindet. Dies soll als Sinnbild für das Entdecken neuer Dinge stehen</p>
+          <p><strong>Bedeutung:</strong> einen abgerundeten Rahmen mit einem violett-blauen Berg und einer weißen Schneespitze. Dies soll als Sinnbild für das Entdecken neuer Dinge stehen</p>
         </article>
 
         <article class="info-box">
-          <h3>3. Farbmarke (Marken-Farbkombination)</h3>
-          <div style="display:flex; gap:0.5rem; margin:0.6rem 0;" aria-label="Farbkombination Nacht-Anthrazit, Indigo-Violett und Royal-Blau">
-            <span style="display:inline-block; width:42px; height:42px; background:#0e0e14; border:1px solid #fff; border-radius:6px;" title="#0E0E14"></span>
-            <span style="display:inline-block; width:42px; height:42px; background:#7c6cf6; border-radius:6px;" title="#7C6CF6"></span>
-            <span style="display:inline-block; width:42px; height:42px; background:#3b82f6; border-radius:6px;" title="#3B82F6"></span>
-          </div>
-          <p><strong>Bedeutung:</strong> Die Kombination aus tiefem Blau (<code>#0E0E14</code>) dient als ruhige Gallerie-Bühne sowie Violett (<code>#7C6CF6</code>) und Königsblau (<code>#3B82F6</code>) als kreativ-technischem Akzent.</p>
+          <h3>3. Wortbildmarke</h3>
+          <svg class="brand-wordmark" width="215" height="38" viewBox="0 0 215 38" role="img" aria-label="ARTventure. Logo">
+              <!-- Großes ART in Weiß -->
+              <text x="0" y="29" fill="#f5f5f7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="0.5">ART</text>
+
+              <!-- Kleines venture. in Violett -->
+              <text x="58" y="29" fill="#a78bfa" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="0.2">venture.</text>
+
+              <!-- Querstrich ab dem kleinen t, der gezielt über venture. verläuft -->
+              <rect x="61" y="13.5" width="96" height="3" rx="1.5" fill="#a78bfa" />
+            </svg>
+          <p><strong>Bedeutung:</strong>Das große, weiße ART steht für Kunst und das kleine, violette venture für die digitale Umsetzung. Durch das durchgezogene Querstriche des kleinen Ts entsteht ein Rahmen über dem
+          Schriftzug, die passend zu unserer PHilosophie an einen Bilderrahmen um ein Kunstwerk erinnert</p>
         </article>
       </div>
     </section>
@@ -95,7 +107,7 @@
           <tr>
             <td><strong>Klasse 9</strong></td>
             <td>herunterladbare Computersoftware</td>
-            <td>Desktop-Anwendung <em>ARTventure. Wallpaper-Engine</em> sowie die herunterladbaren 4K-Artist-Editionen.</td>
+            <td>Desktop-Anwendung <em>ARTventure. Wallpaper-Engine</em></td>
           </tr>
           <tr>
             <td><strong>Klasse 42</strong></td>
@@ -114,7 +126,7 @@
         <a href="index.html">Shop</a>
         <a href="lizenz.html">Lizenz</a>
         <a href="kontakt.html">Kontakt</a>
-        <a href="rechtliches.html">Impressum &amp; Rechtliches</a>
+        <a href="rechtliches.html">Impressum und Rechtliches</a>
       </div>
     </div>
   </footer>

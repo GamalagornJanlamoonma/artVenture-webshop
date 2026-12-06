@@ -109,6 +109,22 @@ function mockPurchase(title, price) {
   }
 }
 
+function handleCookieChoice(choice) {
+  localStorage.setItem("artventure_cookies", choice);
+  const banner = document.getElementById("cookie-banner");
+  if (banner) {
+    banner.hidden = true;
+  }
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  const savedChoice = localStorage.getItem("artventure_cookies");
+  const banner = document.getElementById("cookie-banner");
+  if (banner && savedChoice) {
+    banner.hidden = true;
+  }
+});
+
 document.addEventListener("DOMContentLoaded", () => {
   renderCatalog("Alle");
 

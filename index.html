@@ -11,14 +11,20 @@
 
   <header>
     <div class="nav-container">
-      <a href="index.html" class="logo" aria-label="ARTventure Startseite">ART<span>venture.</span></a>
+      <a href="index.html" class="logo" aria-label="ARTventure Startseite">
+          <svg class="brand-wordmark" width="215" height="38" viewBox="0 0 215 38" role="img" aria-hidden="true" style="display: block;">
+            <text x="0" y="29" fill="#f5f5f7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="0.5">ART</text>
+            <text x="58" y="29" fill="#a78bfa" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="0.2">venture.</text>
+            <rect x="61" y="13.5" width="96" height="3" rx="1.5" fill="#a78bfa" />
+          </svg>
+        </a>
       <nav aria-label="Hauptnavigation">
         <ul>
-          <li><a href="index.html" aria-current="page">Shop &amp; Software</a></li>
-          <li><a href="about.html">About Us &amp; Marken</a></li>
+          <li><a href="index.html" aria-current="page">Shop</a></li>
+          <li><a href="about.html">About Us</a></li>
           <li><a href="lizenz.html">Lizenz</a></li>
           <li><a href="kontakt.html">Kontakt</a></li>
-          <li><a href="rechtliches.html">Impressum &amp; Rechtliches</a></li>
+          <li><a href="rechtliches.html">Impressum und Rechtliches</a></li>
         </ul>
       </nav>
     </div>
@@ -27,18 +33,28 @@
   <main id="main-content">
     <div id="cart-feedback" class="status-banner" role="status" aria-live="polite" hidden></div>
 
+    <div id="cookie-banner" class="status-banner" role="region" aria-label="Cookie-Einstellungen">
+      <div>
+        <strong>Cookies:</strong> Dürfen wir Cookies zur Analyse nutzen, um die Website zu verbessern?
+      </div>
+      <div class="hero-actions" style="margin-top: 0;">
+        <button class="btn btn-primary" type="button" onclick="handleCookieChoice('erlaubt')">Erlauben</button>
+        <button class="btn btn-secondary" type="button" onclick="handleCookieChoice('nicht_erlaubt')">Nicht erlauben</button>
+      </div>
+    </div>
+
     <section class="hero" aria-labelledby="hero-heading">
       <div>
-        <span class="badge">Desktop-Software v2.4 • Windows &amp; macOS</span>
+        <span class="badge">Desktop-Software v2.4 • Windows und macOS</span>
         <h1 id="hero-heading">Echte Kunst als lebendige Wallpaper-Engine für deinen Bildschirm.</h1>
         <p>
           <strong>ARTventure.</strong> entstand aus der Idee, eine Brücke zwischen aufstrebenden Künstlerinnen und Künstlern sowie Kunstliebhabern zu schlagen – für alle, die eine breite Bandbreite an Stilen entdecken möchten und sich einen unkomplizierten, direkten Zugang zu echter Kunst wünschen.
         </p>
         <p>
-          Unsere Desktop-Software verwandelt handgezeichnete Werke (100 % ohne KI) in ressourcenschonende, dynamische Hintergründe mit Parallax-Tiefe, Tageszeit-Anpassung und Multi-Monitor-Unterstützung.
+          Unsere Desktop-Software verwandelt handgezeichnete Werke (100 % ohne KI) in  dynamische Hintergründe mit diversen Widgets.
         </p>
         <div class="hero-actions">
-          <a href="#editionen" class="btn btn-primary">Software-Editionen entdecken</a>
+          <a href="#editionen" class="btn btn-primary">Wallpaper-Editionen entdecken</a>
         </div>
       </div>
       <div class="hero-preview">
@@ -47,12 +63,12 @@
     </section>
 
     <section aria-labelledby="funktionen-heading">
-      <h2 id="funktionen-heading">Software-Funktionen &amp; Geschäftsmodell </h2>
+      <h2 id="funktionen-heading">Software-Funktionen und Geschäftsmodell </h2>
       <div class="grid-3">
         <div class="info-box">
           <h3>Kernfunktionen der App</h3>
           <ul>
-            <li>4K-Skalierung &amp; sanfte Parallax-Bewegung</li>
+            <li>4K-Skalierung und sanfte Parallax-Bewegung</li>
             <li>Automatischer Wechsel nach Tageszeit oder Fokus-Timer</li>
             <li>Akku-Sparmodus (pausiert automatisch bei Vollbild-Apps)</li>
             <li>Offline-Bibliothek ohne Cloud-Zwang</li>
@@ -67,17 +83,17 @@
           </ul>
         </div>
         <div class="info-box">
-          <h3>Freemium &amp; Lizenzen</h3>
+          <h3>Freemium &und Lizenzen</h3>
           <ul>
-            <li><strong>Artist-Editionen (Einmalkauf):</strong> Dauerhafte Lizenz ab 5,90 €</li>
-            <li><strong>ARTventure. Pro (Abo):</strong> 4,99 €/Monat für alle Editionen &amp; Updates</li>
+            <li><strong>Wallpaper-Editionen (Einmalkauf):</strong> Dauerhafte Lizenz ab 5,90 €</li>
+            <li><strong>ARTventure. Pro (Abo):</strong> 4,99 €/Monat für alle Editionen und  Updates</li>
           </ul>
         </div>
       </div>
     </section>
 
     <section id="editionen" aria-labelledby="katalog-heading">
-      <h2 id="katalog-heading">Weitere Artist-Editionen</h2>
+      <h2 id="katalog-heading">Weitere Wallpaper-Editionen</h2>
       <p>
         Unsere digitale Gallerie bietet aufstrebenden Künstlerinnern und Künstlern aus aller Welt eine eigene Bühne für ihre Werke - unabhängig von der Stilrichtung, 
         sodass jedes Talent geschätzt und unterstützt werden kann
